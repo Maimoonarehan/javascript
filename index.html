@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Assignments Combined</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>All Assignments in One Page</h1>
+
+  <!-- Assignment 1 -->
+  <section>
+    <h2>Assignment 1: Signup Form</h2>
+    <form id="signupForm">
+      <label>Full name <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="email" required></label>
+      <label>Password <input type="password" name="password" required></label>
+      <label>Gender
+        <select name="gender">
+          <option>Prefer not to say</option>
+          <option>Female</option>
+          <option>Male</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label><input type="checkbox" name="terms"> Accept terms</label>
+      <button type="submit">Sign up</button>
+      <button type="reset">Reset</button>
+    </form>
+    <div id="displayArea" class="result">Submit the form to see the data here.</div>
+  </section>
+
+  <!-- Assignment 2 -->
+  <section>
+    <h2>Assignment 2: Read More Items</h2>
+    <div id="itemsContainer"></div>
+  </section>
+
+  <!-- Assignment 3 -->
+  <section>
+    <h2>Assignment 3: Student Management</h2>
+    <form id="studentForm">
+      <label>Name: <input type="text" name="name" required></label>
+      <label>Age: <input type="number" name="age" min="1" required></label>
+      <label>Course:
+        <select name="course">
+          <option>Computer Science</option>
+          <option>Mathematics</option>
+          <option>Physics</option>
+          <option>Economics</option>
+        </select>
+      </label>
+      <label>Roll #: <input type="text" name="roll" required></label>
+      <button type="submit">Add Student</button>
+    </form>
+
+    <table id="studentsTable">
+      <thead>
+        <tr><th>#</th><th>Name</th><th>Age</th><th>Course</th><th>Roll</th><th>Actions</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div id="editArea" class="edit-area hidden">
+      <h3>Edit Student</h3>
+      <form id="editForm">
+        <input type="hidden" name="index">
+        <label>Name: <input type="text" name="name" required></label>
+        <label>Age: <input type="number" name="age" min="1" required></label>
+        <label>Course:
+          <select name="course">
+            <option>Computer Science</option>
+            <option>Mathematics</option>
+            <option>Physics</option>
+            <option>Economics</option>
+          </select>
+        </label>
+        <label>Roll #: <input type="text" name="roll" required></label>
+        <button type="submit">Save</button>
+        <button type="button" id="cancelEdit">Cancel</button>
+      </form>
+    </div>
+  </section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
